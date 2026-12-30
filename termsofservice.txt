@@ -1,19 +1,102 @@
-QI - JIANGHU
-LEGAL NOTICE & TERMS OF USE
-Application Protection & Copyright Policy
-(Copied from the in-app Tools window: rpg/src/scenes/tools.js, renderToolsPolicySection)
+# Qi - Jianghu — Terms & Conditions
 
-1. Strict Protection of Proprietary Code & Application Assets:
-All custom source code, compiled binaries, scripts, game balance data, cultivation mechanics, visual artwork, user interface designs, audio compositions, and written lore created for this application are the exclusive proprietary and copyrighted works of the developer. The developer claims exclusive ownership solely over code, artwork, and assets outside of the third-party open-source libraries and modules listed in the Software Licensing section below. Accessing, decompiling, disassembling, reverse-engineering, redistributing, mirroring, or creating unauthorized derivative works of the developer's proprietary code and game assets is strictly prohibited without express prior written consent.
+**Last Updated:** 30 December 2026  
+**Policy Version:** `2026-12-28-v2`  
+**Application:** Qi - Jianghu (Android / Web · `com.marsellusw.qi_jianghu` · v3.0.24 / v55)  
+**Related Documents:** [Privacy Policy](./PrivacyPolicy.md) · [Account & Data Deletion](./AccountDeletion.md)
 
-2. Scope of Developer Ownership & Third-Party Modules:
-The developer asserts intellectual property ownership only over the bespoke application code, original art, custom game balance systems, and narrative assets created specifically for Qi - Jianghu. The developer makes no claim of ownership over open-source packages, runtime dependencies, or third-party modules explicitly cataloged and attributed in the Software Licensing section (including, but not limited to, Capacitor, Firebase, Vite, Morphdom, and Cormorant Garamond / Manrope fonts), which remain the copyrighted property of their respective authors under their declared open-source licenses.
+---
 
-3. Google & Firebase Personal Information Handling:
-If you choose to link your account or authenticate via Google / Google Play Games or Apple OAuth, your sign-in credentials, unique account identifier, display name, and email address are transmitted to and handled directly by Google and Google Cloud / Firebase Authentication infrastructure. Cloud save progress and Jade Slip backup records are synchronized with Cloud Firestore servers operated by Google. Google processes and protects this data under Google's Privacy Policy (https://policies.google.com/privacy) and Google Cloud Data Processing Terms. The developer never accesses, receives, or stores your Google account passwords or payment details.
+## 1. Acceptance of Terms & Right to Revise
 
-4. Acceptance of Policy & Waiver of Claims:
-By downloading, installing, launching, or playing this game, you unconditionally acknowledge and agree to these terms. Players make no claim - and irrevocably waive any right to assert any claim - to ownership, authorship, or intellectual property rights over any proprietary copyright material, code, systems, or assets created by the developer.
+By downloading, installing, launching, creating an account in, or playing **Qi - Jianghu** (the "Game"), you unconditionally acknowledge and agree to be bound by these Terms and Conditions ("Terms") and our [Privacy Policy](./PrivacyPolicy.md). If you do not agree to these Terms, you must immediately stop playing and uninstall the Game.
 
-(c) All Rights Reserved · Proprietary Software & Intellectual Property Protection Coverage · Open-Source Modules Attributed Under Respective Licenses
+The developer reserves the right to update, amend, or replace these Terms at any time. Continued access to or use of the Game after changes take effect constitutes your binding acceptance of the revised Terms.
 
+---
+
+## 2. Limited License & No Player Ownership of Accounts or Virtual Items
+
+Subject to your ongoing compliance with these Terms, the developer grants you a limited, personal, non-exclusive, non-transferable, non-sublicensable, and revocable license to access and play the Game strictly for non-commercial entertainment.
+
+**Accounts are NOT owned by players.** You acknowledge and agree that you have no ownership, title, monetary interest, or proprietary right in any cultivator account, character profile, username, ranking, virtual currency (including Gold, Diamonds, and Primordial Crystals), equipment, Mystical Treasures, Spirit Beasts, weapon skill trees, or any other digital item or save data associated with the Game. All accounts and virtual assets remain the sole and exclusive property of the developer.
+
+Accounts and virtual items may not be sold, rented, traded for real-world money, transferred, or assigned outside the authorized in-game systems.
+
+---
+
+## 3. Developer Right to Modify, Suspend, or Terminate Accounts
+
+The developer reserves the absolute right to modify, alter, rebalance, reset, restrict, suspend, or permanently terminate any player account, character progress, virtual balance, inventory, or account information at any time, with or without prior notice, and for any reason at the developer's sole discretion.
+
+Reasons for modification, suspension, or termination include, without limitation:
+- Suspected cheating, rapid-climb PvP velocity manipulation, or exploiting bugs
+- Automating gameplay (bots, scripts, or macros)
+- Memory, network, or save tampering
+- Diamond Market manipulation
+- Harassment or abusive usernames
+- Payment fraud or chargebacks
+- Prolonged inactivity, maintenance, or discontinuation of any Game feature or service
+
+---
+
+## 4. Virtual Purchases, Finality & Refund Policy
+
+**ALL PURCHASES ARE FINAL AND NON-REFUNDABLE.** Optional in-app purchases (including Diamonds, cosmetic appearances, perks, and bundles) are digital licensed content fulfilled immediately upon confirmation through Google Play Billing or the applicable storefront.
+
+- **Bans Following Recent Purchases & Fringe Refund Issues:** In the case of an account being banned after having recently made a purchase, refunds may be considered by the developer in certain circumstances at the developer's sole discretion. The developer will also consider fringe issues regarding refunds on a case-by-case basis through our direct in-app support submission form.
+- **Account Ban Notice for Processed Refunds:** Please be aware that if a refund, payment reversal, or chargeback is processed through (whether via developer review, storefront refund, or bank dispute), it may result in the permanent ban or termination of the associated Game account and revocation of all licensed virtual items.
+
+---
+
+## 5. Strict Protection of Proprietary Code, Assets & Copyright
+
+All custom source code, compiled binaries, scripts, server logic, game balance data, cultivation mechanics, pixel sprites, visual artwork, user interface designs, audio compositions, and written lore created for **Qi - Jianghu** are the exclusive proprietary and copyrighted works of the developer.
+
+Accessing, copying, decompiling, disassembling, reverse-engineering, scraping, tampering with network traffic, bypassing security or anti-tamper controls, redistributing, mirroring, or creating unauthorized derivative works of the developer's proprietary code or game assets is strictly prohibited without express prior written consent.
+
+Players make no claim—and irrevocably waive any right to assert any claim—to ownership, authorship, or intellectual property rights over any proprietary copyright material, code, systems, or assets created by the developer.
+
+---
+
+## 6. Scope of Developer Ownership & Third-Party Open-Source Modules
+
+The developer asserts intellectual property ownership solely over the bespoke application code, original art, custom game balance systems, and narrative assets created specifically for **Qi - Jianghu**.
+
+The developer makes no claim of ownership over third-party open-source packages, runtime dependencies, or fonts (including, without limitation, Capacitor, Vite, Morphdom, Google Cloud / Firestore SDKs, and Cormorant Garamond / Manrope fonts), which remain the copyrighted property of their respective authors under their declared licenses.
+
+---
+
+## 7. Google & Cloud Infrastructure Handling
+
+If you choose to link your account or authenticate via Google or Google Play Games, your authentication tokens and account identifiers are verified using Google OAuth infrastructure and cloud save snapshots are stored on Google Cloud / Firestore servers. Google processes this data under [Google's Privacy Policy](https://policies.google.com/privacy). The developer never accesses, receives, or stores your Google password or payment card details.
+
+---
+
+## 8. Disclaimer of Warranties ("AS IS")
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE GAME AND ALL RELATED SERVICES ARE PROVIDED ON AN **"AS IS"** AND **"AS AVAILABLE"** BASIS WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, UNINTERRUPTED AVAILABILITY, OR ERROR-FREE OPERATION.
+
+The developer does not guarantee that servers will always be online, that game progress or virtual items will never be lost or adjusted for balance, or that the Game will be compatible with every device or operating system update.
+
+---
+
+## 9. Limitation of Liability & Indemnification
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE DEVELOPER BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, INCLUDING LOSS OF VIRTUAL ITEMS, LOSS OF ACCOUNT PROGRESS, LOSS OF DATA, LOSS OF PROFITS, OR DEVICE MALFUNCTION, ARISING OUT OF OR RELATING TO YOUR USE OF OR INABILITY TO USE THE GAME, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+To the extent any liability cannot be excluded under applicable law, the developer's total aggregate liability for any claim arising out of or relating to the Game shall not exceed the total amount actually paid by you to the developer for in-app purchases during the three (3) months immediately preceding the event giving rise to the claim (or £0 / $0 if you have made no purchases). Nothing in these Terms limits liability that cannot legally be excluded under mandatory consumer protection laws.
+
+You agree to indemnify and hold harmless the developer from any claims, losses, liabilities, or expenses arising out of your breach of these Terms, misuse of the Game, or unauthorized interference with Game code or services.
+
+---
+
+## 10. Severability, Enforcement & Contact
+
+If any provision of these Terms is held invalid or unenforceable by a court of competent jurisdiction, the remaining provisions shall continue in full force and effect. Failure by the developer to enforce any right or provision does not constitute a waiver of that right.
+
+For support, account inquiries, or fringe refund requests, please use the **Direct Developer Report** button in the app.
+
+---
+
+*© All Rights Reserved · Qi - Jianghu Proprietary Software & Intellectual Property Protection · Open-Source Modules Attributed Under Respective Licenses.*

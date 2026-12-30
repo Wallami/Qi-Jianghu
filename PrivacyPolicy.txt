@@ -1,142 +1,80 @@
-PRIVACY POLICY
+# Qi - Jianghu: Account & Data Deletion Request
 
-Qi Jianghu (the "Game")
+**Effective Date:** 30 December 2026  
+**Policy Version:** `2026-12-28-v2`  
+**Application:** Qi - Jianghu (Android / Web · `com.marsellusw.qi_jianghu` · v3.0.24 / v55)  
+**Privacy Policy:** [PrivacyPolicy.md](./PrivacyPolicy.md)  
+**Terms & Conditions:** [TermsAndConditions.md](./TermsAndConditions.md)
 
-Last updated: 6 October 2026
+---
 
-This Privacy Policy explains how the Game collects, uses, stores, and
-protects information when you play. It applies to the Android app and
-any companion web build distributed by the developer. By installing
-or using the Game, you agree to the practices described below.
+## 1. Overview
 
-1. WHO WE ARE
+In compliance with Google Play Developer Data Safety policies and international privacy regulations (including UK GDPR, EU GDPR, and CCPA), players of **Qi - Jianghu** have the right to request the complete and permanent deletion of their account, authentication sessions, linked Google/Google Play identifiers, and all associated cloud save data.
 
-The Game is developed and published by an independent developer
-("we", "us", "our"). If you have questions about this policy or how
-your data is handled, you can contact us using the support details
-listed on the app's store page.
+You can delete your account **immediately inside the app** (either while signed in or directly from the Login screen), via the **In-App Contact / Report Developer** form, or **externally via email** if you have already uninstalled the application.
 
-2. INFORMATION WE COLLECT
+---
 
-We aim to collect the minimum data necessary to run the Game. The
-categories of information involved are:
+## 2. In-App Instant Account Deletion (Recommended)
 
-  a) Game progress and system data (stored locally on your device)
-     - Character stats, inventory, equipment, currency, cultivation
-       progress, quest/path progress, settings (e.g. volume), and
-       other save-game data generated as you play.
-     - This data is stored locally on your device using browser/app
-       storage (e.g. localStorage) and is not transmitted to our
-       servers unless you choose to sign in (see below).
+If you have **Qi - Jianghu** installed on your device, you can permanently delete your account in two ways:
 
-  b) Account and authentication data (only if you sign in)
-     - If you choose to link or create an account using "Sign in
-       with Google" or "Sign in with Apple", we use Firebase
-       Authentication (a Google service) to manage that sign-in.
-     - This may involve transmitting and storing a unique account
-       identifier, your display name, email address, and profile
-       picture (as provided by Google/Apple), to Firebase's servers
-       so that your identity can be verified and, where applicable,
-       your progress can be associated with your account.
-     - We do not receive or store your Google/Apple account
-       password. Authentication is handled entirely by Google/Apple
-       and Firebase.
+### Option A — From the Account Tab (While Signed In)
+1. Open **Qi - Jianghu** and tap the **Account** tab (`◎`) on the bottom navigation bar.
+2. Scroll to the **"Account Deletion & Data Privacy"** section.
+3. Tap **"Delete Account & Wipe Cloud Data"**.
+4. Read the confirmation prompt and confirm permanent deletion.
 
-  c) Technical and diagnostic data
-     - Basic device and app information (such as app version,
-       platform, and crash/error logs) may be generated to help
-       diagnose problems. Where this is transmitted off-device, it
-       is sent via Firebase infrastructure.
+### Option B — From the Login Screen
+1. Launch **Qi - Jianghu** to the Login / Account Gate screen.
+2. Tap **"Delete Account"** and complete Google / Google Play verification to confirm ownership of the account you wish to erase.
+3. Confirm permanent deletion.
 
-We do not collect payment card details, precise location data, or
-contacts. The Game does not contain third-party advertising SDKs.
+### What Happens Immediately
+Our server endpoint (`deletePlayerAccount`) immediately revokes all active JWT sessions, unlinks Google / Google Play authentication records, cancels any active Diamond Market listings, purges your Cloud Firestore profile, economy, checkpoints, PvP, Sect, and Faction Warfare records, and wipes local browser/device storage, returning the app to a fresh unlinked guest state.
 
-3. HOW WE USE YOUR INFORMATION
+---
 
-We use the information described above only to:
-  - Save and restore your game progress.
-  - Authenticate you if you choose to sign in.
-  - Diagnose and fix technical issues (crash/error data).
-  - Maintain the security and integrity of the Game.
+## 3. In-App Support or External Deletion Request (Without App Installed)
 
-We do not sell your data, and we do not use your data for targeted
-advertising.
+### Via In-App Developer Support Form
+Open **Account → Contact / Report to Developer**, select the **"🔒 Privacy / Data Deletion Request"** topic, and submit your request directly without exposing personal email addresses in the app.
 
-4. TRANSMISSION TO AND STORAGE BY FIREBASE
+### External Email Request (If You Already Uninstalled the App)
+If you have uninstalled **Qi - Jianghu** or cannot access your device, you may submit an external deletion request directly to the developer:
 
-Where applicable, data described in Section 2(b) and 2(c) is
-transmitted to and processed by Firebase, a cloud platform operated
-by Google. Firebase may store this data on servers located outside
-of the United Kingdom or European Economic Area, including in the
-United States. Google provides contractual and technical safeguards
-(such as Standard Contractual Clauses) for these transfers.
+* **Contact Email:** `michael.cupofjava@gmail.com`
+* **Email Subject Line:** `Account Deletion Request - Qi Jianghu`
+* **Information to Include:**
+  - The registered email address associated with the Google / Google Play account used to sign into the game.
+  - Your Cultivator ID / `UID` and Cultivator Alias (optional, if known).
 
-Firebase's handling of this data is additionally governed by
-Google's own Privacy Policy (https://policies.google.com/privacy)
-and Firebase's data processing terms. We encourage you to review
-these if you want full details of Google's own practices as a
-data processor/sub-processor.
+### Verification
+To protect player security and prevent unauthorized erasure of accounts, external email requests must be dispatched from the registered email address linked to the account.
 
-Game progress data stored only on your device (Section 2(a)) is not
-sent to Firebase unless a future feature (such as cloud save) is
-enabled and clearly communicated to you.
+---
 
-5. DATA RETENTION
+## 4. What Data Is Permanently Deleted
 
-  - Locally stored game data remains on your device until you
-    clear the app's storage/data or uninstall the Game.
-  - Account data held in Firebase Authentication is retained for as
-    long as your account exists, or until you request deletion.
+Upon processing an account deletion request:
+* **Authentication & Linked Identity Records:** All active custom JWT session tokens, linked Google / Google Play OAuth subject records (`google_links`), masked email previews, Firebase Auth user record (if present), and unique User Identifier (`UID`).
+* **Cloud Save & Progression Data:** All Cloud Firestore documents under `/players/{uid}`, `/players/{uid}/private/economy`, `/players/{uid}/checkpoints/*`, `/sect_contributions/{uid}`, and `/warfare_contributions/{uid}` — including cultivation realms, equipment inventories, Mystical Treasures, Spirit Beasts, dual Weapon Skill Tree loadouts, World Map / tradeskill progress, and Jade Slip backup records.
+* **Multiplayer & Market Presence:** Active Diamond Market listings (automatically cancelled), personal PvP Arena ladder snapshots (`S1`+), Sect Ranking contributions, and Faction Warfare contributions.
+* **Diagnostic & Support Records:** Temporary diagnostic logs or support reports linked to your Cultivator ID.
 
-6. YOUR RIGHTS
+---
 
-If you are in the UK or EEA, you have rights under the UK GDPR / EU
-GDPR, including the right to:
-  - Request access to the personal data we hold about you.
-  - Request correction or deletion of your personal data.
-  - Withdraw consent for sign-in based features (by signing out
-    and/or deleting your account).
-  - Lodge a complaint with the UK Information Commissioner's Office
-    (ICO) at ico.org.uk if you believe your data has been mishandled.
+## 5. What Data May Be Retained
 
-To exercise these rights, contact us using the details on the app's
-store listing. Since most game data lives on your own device, you
-can also delete it at any time via your device's app settings
-(clear storage/data or uninstall).
+* **Non-Personal Aggregated Metrics:** Anonymized, aggregated usage and performance telemetry (`system_usage`) that cannot be linked back to any individual identity.
+* **Minimal Legal / Financial Records:** Where in-app purchase or financial records are mandated by tax, accounting, or anti-fraud statutes (such as Google Play Billing transaction IDs), only minimal non-gameplay transaction references may be retained in secure compliance archives.
+* **Non-PII Deletion Audit Log:** A minimal, PII-free timestamped audit entry confirming that deletion was executed.
 
-7. CHILDREN'S PRIVACY
+---
 
-The Game is not directed at children under 13 (or the relevant age
-of digital consent in your country). We do not knowingly collect
-personal data from children. If you believe a child has provided us
-with personal data, please contact us so we can delete it.
+## 6. Processing Timeline
 
-8. DATA SECURITY
-
-We rely on Firebase's built-in security infrastructure (encryption
-in transit via HTTPS/TLS, and Google's access controls) to protect
-any data transmitted off-device. No method of electronic storage or
-transmission is 100% secure, and we cannot guarantee absolute
-security.
-
-9. THIRD-PARTY SERVICES
-
-The only third-party service integrated into the Game is Firebase
-(Google), used for optional sign-in and diagnostics. The Game does
-not integrate third-party analytics or advertising SDKs beyond this.
-If this changes in a future update, this policy will be updated
-accordingly.
-
-10. CHANGES TO THIS POLICY
-
-We may update this Privacy Policy from time to time, for example to
-reflect new features (such as cloud saves) or legal requirements.
-The "Last updated" date at the top of this document will reflect the
-most recent changes. Continued use of the Game after changes take
-effect constitutes acceptance of the revised policy.
-
-11. CONTACT US
-
-If you have any questions about this Privacy Policy or how your
-data is handled, please contact us via the support/contact details
-provided on the Game's Google Play Store listing.
+* **In-App Deletions** (Account tab or Login screen) take effect **immediately**.
+* **In-App Support Form & External Email Requests** are verified and processed manually within **7 to 14 business days**.
+* Once deletion is completed, all cultivation progress, virtual items, and cloud saves are **permanently erased and cannot be recovered**.

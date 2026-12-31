@@ -3,8 +3,6 @@
 **Effective Date:** 30 December 2026  
 **Policy Version:** `2026-12-28-v2`  
 **Application:** Qi - Jianghu (Android / Web · `com.marsellusw.qi_jianghu` · v3.0.24 / v55)  
-**Privacy Policy:** [PrivacyPolicy.md](./PrivacyPolicy.md)  
-**Terms & Conditions:** [TermsAndConditions.md](./TermsAndConditions.md)
 
 ---
 
